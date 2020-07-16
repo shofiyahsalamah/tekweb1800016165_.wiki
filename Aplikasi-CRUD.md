@@ -1,0 +1,10 @@
+NAMA: SHOFIYAH SALAMAH
+
+NIM: 1800016165
+
+KELAS PRAKTIKUM/TEORI: C
+
+Langkah-Langkah Pengerjaan:
+
+1. pertama 
+
