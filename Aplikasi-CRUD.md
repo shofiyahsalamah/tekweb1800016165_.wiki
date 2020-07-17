@@ -8,7 +8,7 @@ KELAS PRAKTIKUM/TEORI: C
 
 Langkah-Langkah Pengerjaan:
 
-1. pertama coding paa file user_view_edit.php
+1. pertama coding pada file user_view_edit.php
 
 2. coding pada view_tambah_data
 
@@ -39,5 +39,22 @@ Langkah-Langkah Pengerjaan:
 
 15. berikut tampilan untuk halaman User
 
-16. 
+16. klik tombol menambahkan data jika ingin menambakan data dan terdapat tombol simpan data agar data tersebut tersimpan pada halaman user dan data user 
+    pada database.berikut tampilan untuk menambahkan data. 
+
+17. lalu coba untuk menambahkan data. dengan contoh nama sherlock , dan email sherloc@hmail.com. lalu simpan data
+
+18. berikut tampilan pada halaman user setelah menambahkan data maka akan muncul pada table tersebut
+
+19. setelah itu mencoba untuk mengedit data(update data). untuk contoh data berikut 
+
+20. lalu data tersebut di edit nama dan email nya sebagai berikut. dan simpan data
+
+21. setelah itu data akan berubah. berikut adalah gambar setelah data di update
+
+22. lalu coba untuk menghapus data, klik delete pada salah satu data dan akan muncul peringatan (alert) "Apakah Anda Yakin Untuk Menghapus Data?". jika 
+    batal untuk menghapus maka klik tombol"Batal", dan jika hapus klik tombol "Oke"
+
+23. berikut tampilan jika kita mengklik "Oke" pada delete
+
 
