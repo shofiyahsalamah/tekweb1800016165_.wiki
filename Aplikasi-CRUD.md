@@ -20,8 +20,6 @@ Langkah-Langkah Pengerjaan:
 
 6. coding pada User_form
 
-7. coding pada USer.php
-
 8. Coding pada Database
 
 9. lalu membuat database di localhost/phpmyadmin agar nanti membuat data untuk user
