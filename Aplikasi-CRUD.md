@@ -10,17 +10,31 @@ Langkah-Langkah Pengerjaan:
 
 1. pertama coding pada file user_view_edit.php
 
+![image](https://user-images.githubusercontent.com/62321226/87787391-c294b880-c865-11ea-9680-f08f1f264649.png)
+
 2. coding pada view_tambah_data
+
+   ![image](https://user-images.githubusercontent.com/62321226/87787428-d17b6b00-c865-11ea-9003-ba755f3aed54.png)
 
 3. coding pada login.php
 
+   ![image](https://user-images.githubusercontent.com/62321226/87787501-eeb03980-c865-11ea-9033-d91d73260e98.png)
+
 4. coding pada user_view.php
+
+   ![image](https://user-images.githubusercontent.com/62321226/87787526-fc65bf00-c865-11ea-9a95-8a5d1f609f28.png)
 
 5. coding pada M_user.php
 
+   ![image](https://user-images.githubusercontent.com/62321226/87787551-07205400-c866-11ea-94c1-171f213cdc99.png)
+
 6. coding pada User_form
 
+   ![image](https://user-images.githubusercontent.com/62321226/87787576-12737f80-c866-11ea-9d34-25e664e07b70.png)
+
 8. Coding pada Database
+
+   ![image](https://user-images.githubusercontent.com/62321226/87787596-1bfce780-c866-11ea-9dc7-e9073931e1c7.png)
 
 9. lalu membuat database di localhost/phpmyadmin agar nanti membuat data untuk user
 
