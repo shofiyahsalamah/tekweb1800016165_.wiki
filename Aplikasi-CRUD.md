@@ -56,7 +56,7 @@ Langkah-Langkah Pengerjaan:
     ![image](https://user-images.githubusercontent.com/62321226/87789372-22d92980-c869-11ea-81ac-7dbf244aee18.png)
 
 
-13. setelah login maka akan diarahkan pada halaman user, dan disitu terdapat "User ID, Nama, Email, Akis". dan untuk aksi terdapat "Delete dan Edit".
+13. setelah login maka akan diarahkan pada halaman user, dan disitu terdapat "User ID, Nama, Email, Aksi". dan untuk aksi terdapat "Delete dan Edit".
     dan ada button "Menambahkan Data". dan klik logout untuk kembali pada halaman login
 
      
@@ -69,7 +69,7 @@ Langkah-Langkah Pengerjaan:
 
     ![image](https://user-images.githubusercontent.com/62321226/87789417-38e6ea00-c869-11ea-9548-9ea093691193.png)
 
-16. lalu coba untuk menambahkan data. dengan contoh nama sherlock , dan email sherloc@hmail.com. lalu simpan data
+16. lalu coba untuk menambahkan data. dengan contoh nama sherlock , dan email sherlock@gmail.com. lalu simpan data
 
     ![image](https://user-images.githubusercontent.com/62321226/87789429-3edccb00-c869-11ea-9bac-ee917a9095a9.png)
 
