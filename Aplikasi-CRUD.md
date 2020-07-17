@@ -53,12 +53,13 @@ Langkah-Langkah Pengerjaan:
 12. berikut tampilan login. lalu masukan email dan password yang telah dibuat di database
 
     ![image](https://user-images.githubusercontent.com/62321226/87789342-1785fe00-c869-11ea-9224-a37b274a08eb.png)
+    ![image](https://user-images.githubusercontent.com/62321226/87789372-22d92980-c869-11ea-81ac-7dbf244aee18.png)
+
 
 13. setelah login maka akan diarahkan pada halaman user, dan disitu terdapat "User ID, Nama, Email, Akis". dan untuk aksi terdapat "Delete dan Edit".
     dan ada button "Menambahkan Data". dan klik logout untuk kembali pada halaman login
 
-     ![image](https://user-images.githubusercontent.com/62321226/87789372-22d92980-c869-11ea-81ac-7dbf244aee18.png)
-
+     
 14. berikut tampilan untuk halaman User
 
      ![image](https://user-images.githubusercontent.com/62321226/87789394-2ec4eb80-c869-11ea-96df-9ba8a15b198b.png)
